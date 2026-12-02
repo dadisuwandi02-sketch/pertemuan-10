@@ -1,0 +1,24 @@
+<?php
+class hewan {
+    final public function bernapas(){
+        echo "hewan membutuhkan oksigen.<br>"; 
+    }
+    public function suara() {echo "suara hewan.<br>"; }
+}
+class Kucing extends Hewan {
+    public function suara() { echo "Meong!<br>"; }
+}
+class Anjing extends Hewan {
+    public function suara() { echo "Guk guk!<br>"; }
+}
+class Ayam extends Hewan {
+    public function suara() { echo "Kukuruyuk!<br>"; }
+}
+function tampilkan(Hewan $objek) {
+    $objek->bernapas();
+    $objek->suara();
+    echo "<hr>";
+}
+tampilkan(new Kucing());
+tampilkan(new Anjing());
+tampilkan(new Ayam());
